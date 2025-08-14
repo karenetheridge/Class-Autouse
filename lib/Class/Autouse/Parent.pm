@@ -8,7 +8,7 @@ use 5.006;
 use strict;
 use Class::Autouse ();
 
-our $VERSION = '2.02';
+our $VERSION = '2.03';
 
 # Anti-loop protection.
 # Maintain flags for "is the class in the process of loading"

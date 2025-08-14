@@ -31,7 +31,7 @@ use constant DB    => !! $DB;
 use constant DEBUG => !! $DEBUG;
 print "Class::Autouse -> Debugging Activated.\n" if DEBUG;
 
-our $VERSION = '2.02';
+our $VERSION = '2.03';
 
 # Compile-time Initialisation and Optimisation
 BEGIN {
