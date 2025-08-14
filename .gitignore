@@ -1,0 +1,6 @@
+/.ackrc
+/.build/
+!/.gitignore
+/.latest
+/Class-Autouse-*/
+/Class-Autouse-*.tar.gz
